@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Amor 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Feliz Cumpleaños, Amor 💕</h1>
+        <button id="showLetter">Haz clic para leer tu carta 💌</button>
+        <div id="letter" class="hidden">
+            <p>Gracias por existir. Espero que tengas un día muy bonito, que disfrutes muchísimo y que este último año antes de ser adulto sea increíble. Ojalá cumplas muchísimos más, y que pueda acompañarte en todos ellos, porque no hay nada que me haría más feliz que seguir compartiendo momentos contigo.
+</p>
+            <p>Tu simple existencia me hace feliz. Eres una persona increíble, gentil, llena de luz, con un alma preciosa. Agradezco tanto haber conocido a alguien que vale tanto la pena, y te agradezco a ti por dejarme conocerte de verdad, por abrirte conmigo y mostrarme lo lindo que puedes ser. Todas tus acciones, tus gustos, tus valores, la forma en la que hablas y cómo tratas a los demás… todo eso te hace el niño más dulce y bello que conozco. Tienes esta habilidad de darme paz solo con tu voz y tu presencia, y eso no lo logro con nadie más.
+Hoy, que es un día especial para ti, quiero recordarte lo importante que eres para mí y que siempre voy a estar aquí para lo que necesites. Te aprecio muchísimo, más de lo que imaginas, y haría lo que fuera por verte feliz y sonriendo</p>
+            <p>Amo todo de ti: tu carita, tu cabello, tus ojos, tus cejas, tu sonrisa, tu forma de tratarme, tu obsesión con las pelis, tus cartitas, y tus gustos como berserk. Amo cómo puedes ser tan sensible con tus palabras, pero también tan teasing a veces. Amo cuando me dices cosas lindas porque las repito en mi mente todo el tiempo; me hacen sonreír incluso sin darme cuenta. Y amo cuando me mandas fotitos tuyas, porque te ves tan handsome siempre, que podría mirarte todo el día sin aburrirme ni un segundo.
+</p>
+            <p>Quisiera, con todo mi ser, tenerte a mi lado y poder decirte todo en persona, abrazarte y recordarte lo mucho que me encantas a cada rato. Quisiera saber lo que se siente estar acompañada de alguien como tú, porque no hay nadie que me haga sentir lo mismo.
+</p>
+            <p>Te deseo siempre lo mejor, en todo lo que venga, y que sigas siendo exactamente como eres, porque así ya eres perfecto. <strong> Feliz cumpleaños, te amo.</strong></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

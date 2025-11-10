@@ -1,0 +1,18 @@
+// Corazones flotantes
+function createHeart() {
+  const heart = document.createElement('div');
+  heart.classList.add('heart');
+  heart.textContent = '💖';
+  heart.style.left = Math.random() * window.innerWidth + 'px';
+  heart.style.fontSize = (10 + Math.random() * 30) + 'px';
+  document.querySelector('.heart-container').appendChild(heart);
+
+  setTimeout(() => heart.remove(), 6000);
+}
+
+setInterval(createHeart, 500);
+
+// Mostrar mensaje de regalo
+function revealMessage(button) {
+  const message = button.nextElementSibling;
+  message.classList.toggle('show');
